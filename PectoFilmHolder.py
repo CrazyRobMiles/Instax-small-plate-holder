@@ -181,6 +181,11 @@ for hole in fitting_holes:
 
 holder_top.translate(App.Vector(0,0,100))
 
+bottom_holder_top = holder_top.copy()
+
+bottom_holder_top.rotate(grip_pos,App.Vector(1,0,0), 180)
+
+
 half_base_height = HOLDER_OUTER_HEIGHT/2 - HOLDER_TOP_HEIGHT
 
 

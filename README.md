@@ -30,7 +30,8 @@ All the  files for the designs are in the stl folder. You need to print one of e
 
 ![Bambu studio screenshot](/images/complete%20print.png)
 
-The holder is held together with M2 bolts. Use M2-4mm for one side and M2-8mm for the other. The two baseplates are used back to back. One of them has larger holes. Use the M2-8mm bolts on this side. They will pass through the top plate and one baseplate and tighten into the other one. Then use the 4mm bolts to secure the top plate to the other side of the film holder. Remember to put the dark slides beneath the top plate before tightening the screws. The holders have small "nubs" which hold the print onto the base, put the Instax print underneath these when loading in hte dark. 
+The holder is held together with M2 bolts. Use M2-4mm for one side and M2-8mm for the other. The two baseplates are used back to back. One of them has larger holes. Use the M2-8mm bolts on this side. They will pass through the top plate and one baseplate and tighten into the other one. Then use the 4mm bolts to secure the top plate to the other side of the film holder. Remember to put the dark slides beneath the top plate before tightening the screws. The holders have small "nubs" which hold the print onto the base, put the Instax print underneath these when loading in hte dark.
+
 
 The holder designs were produced by a Python program running inside FreeCAD. The Python source is also in the stl folder. I'm presently working on holders for a Thornton Pickard. 
 
